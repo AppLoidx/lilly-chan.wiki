@@ -1,4 +1,4 @@
-# group_queue wiki
+# group_queue wiki - работа с очередью
 Для корректной работы программы необходимы следующие модули:
 1. [Date](https://github.com/AppLoidx/lilly-chan/tree/master/parser_m) (_из parser_m.parser_) для day.py
 <br>Нужен для получения текущей даты и четности недели.
